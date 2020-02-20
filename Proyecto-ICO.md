@@ -1,5 +1,5 @@
 # ICO Project
-Centre: Institut Esteve Terradas i Illa (Cornellà de Llobregat)
+Centre: Institut Esteve Terradas i Illa (Cornellà de Llobregat)`<br>`
 Cicle: Desenvolupament d'aplicacions multiplataforma
 Inici: 26 de febrero de 2020
 Final: 25 de marzo de 2020
