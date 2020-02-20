@@ -24,8 +24,8 @@ Crear la base de datos y collections (2 horas).
 Introducir datos de ejemplo (1 hora).
 
 ## MÓVIL
-Crear proyecto CORDOVA con MATERIALIZE (1 hora)
-Interfaz login (2 horas)
+Crear proyecto CORDOVA con MATERIALIZE (1 hora).
+Interfaz login (2 horas).
 Envía a la API usuario y contraseña, la API devuelve si es correcto o incorrecto. Si es correcto se loggea el usuario. Si no es correcto aparece un Toast diciendo “login incorrecto”. Si es el primer acceso la password se tendrá que cambiar obligatoriamente. (4 horas)
 Menu footer (que funcione como un tabbed pane) con las pestañas: Home, Historial de consultas, Registro de medicación. (2 horas)
 Historial de consultas: Un collapsible en el que aparezca desplegado las consultas pendientes que tiene el paciente y que pueda desplegar una segunda pestaña para ver las consultas que tenía en el pasado. Las consultas se muestran como listas (que cogen la información de la API) y se les puede hacer click. (3 horas)
@@ -37,6 +37,7 @@ El paciente puede hacer click sobre las noticias de la Home y se le abre una pan
 ## DESKTOP
 Interfaz login (1 hora)
 El login se conecta con la base de datos y autentica al doctor (1 hora).
+
 Cuando el médico se loggea el programa carga los datos de pacientes de ese doctor consultando a la base de datos. (1 hora)
 Crear MenuBar con opciones para manejar pacientes (añadir paciente, ver paciente) y logout (1 hora)
 En Home: List de pacientes asignados a ese doctor con un buscador para buscar un paciente concreto. (2 horas)
