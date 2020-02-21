@@ -30,6 +30,9 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 2. Crear la base de datos y collections (2 horas).
 3. Introducir datos de ejemplo (1 hora).
 
+                          DIAGRAMA DB
+![](http://imgfz.com/i/PQKfHnE.png)
+
 ## MÓVIL
 1. Crear proyecto CORDOVA con MATERIALIZE (1 hora).
 2. Interfaz login (2 horas).
