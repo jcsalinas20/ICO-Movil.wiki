@@ -44,6 +44,8 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 9. Home: Un label con mensaje “Hola nombrePaciente” y un cardView que recoja las noticias de la página del ICO y las muestre al paciente (5 horas)
 10. El paciente puede hacer click sobre las noticias de la Home y se le abre una pantalla donde puede leerlas (3 horas)
 
+![](http://imgfz.com/i/yDqEJ56.jpeg)
+
 ## DESKTOP
 1. Interfaz login (1 hora)
 2. El login se conecta con la base de datos y autentica al doctor (1 hora).
@@ -56,6 +58,7 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 9. A la tabla de consultas hay asociado un ContextMenu que permite borrar o modificar las consultas que todavía no se hayan realizado así como programar una nueva consulta.  Cuando se añade o modifica se abre una pestaña con los datos en blanco en caso de agregar o ya rellenados en caso de modificar. En esta pestaña es posible modificar los datos.  Al hacer cualquier cambio se actualiza la base de datos mongo. (3 horas)
 10. También se puede agregar medicación o una consulta a través de un button. (1 hora)
 11. Todos los datos de password e información sensible estarán encriptados. Al agregar un usuario su usuario y password por defecto serán su DNI con letra. (4 horas)
+
 
 ## Reloj
 1. Aplicación para smartwatch que se empareje con el teléfono y reciba alertas a la hora de tomar la medicación. (15 horas).
