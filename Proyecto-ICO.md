@@ -59,6 +59,7 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 10. También se puede agregar medicación o una consulta a través de un button. (1 hora)
 11. Todos los datos de password e información sensible estarán encriptados. Al agregar un usuario su usuario y password por defecto serán su DNI con letra. (4 horas)
 
+![](http://imgfz.com/i/HQ1NvO8.jpeg)
 
 ## Reloj
 1. Aplicación para smartwatch que se empareje con el teléfono y reciba alertas a la hora de tomar la medicación. (15 horas).
