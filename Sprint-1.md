@@ -11,8 +11,8 @@
 6. Crear proyecto CORDOVA con MATERIALIZE (1 hora).
 7. Interfaz login (2 horas).
 8. Envía a la API usuario y contraseña, la API devuelve si es correcto o incorrecto. Si es correcto se loggea el usuario.
-9. Si no es correcto aparece un Toast diciendo “login incorrecto”. Si es el primer acceso la password se tendrá que cambiar obligatoriamente. (4 horas)
-10.Menu footer (que funcione como un tabbed pane) con las pestañas: Home, Historial de consultas, Registro de medicación. (3 horas)
+9. Si no es correcto aparece un Toast diciendo “login incorrecto”. Si es el primer acceso la password se tendrá que cambiar obligatoriamente. (4 horas) 
+10. Menu footer (que funcione como un tabbed pane) con las pestañas: Home, Historial de consultas, Registro de medicación. (3 horas)
 
 # Desktop
 11. Interfaz login (1 hora)
