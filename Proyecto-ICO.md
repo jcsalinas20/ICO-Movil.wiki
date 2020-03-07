@@ -36,7 +36,8 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 ## MÓVIL
 1. Crear proyecto CORDOVA con MATERIALIZE (1 hora).
 2. Interfaz login (2 horas).
-3. Envía a la API usuario y contraseña, la API devuelve si es correcto o incorrecto. Si es correcto se loggea el usuario. 4. Si no es correcto aparece un Toast diciendo “login incorrecto”. Si es el primer acceso la password se tendrá que cambiar obligatoriamente. (4 horas)
+3. Envía a la API usuario y contraseña, la API devuelve si es correcto o incorrecto. Si es correcto se loggea el usuario. 
+4. Si no es correcto aparece un Toast diciendo “login incorrecto”. Si es el primer acceso la password se tendrá que cambiar obligatoriamente. (4 horas)
 5. Menu footer (que funcione como un tabbed pane) con las pestañas: Home, Historial de consultas, Registro de medicación. (2 horas)
 6. Historial de consultas: Un collapsible en el que aparezca desplegado las consultas pendientes que tiene el paciente y que pueda desplegar una segunda pestaña para ver las consultas que tenía en el pasado. Las consultas se muestran como listas (que cogen la información de la API) y se les puede hacer click. (3 horas)
 7. Cuando se hace click en una consulta (en el historial de consultas) se despliega otra pantalla donde se muestran datos de la consulta y un mapa (integrado con Google Maps). (5 horas)
@@ -47,6 +48,7 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 12. Crear botón de configuración con las opciones Mostrar Guía, Cambiar Contraseña o Idioma.
 13. Hace que funcionen los botones de configuración menos el de Idioma.
 14. Poder elegir idioma entre Catalán y Español.
+15. Crear página de precarga de datos.
 
 ![](http://imgfz.com/i/yDqEJ56.jpeg)
 
