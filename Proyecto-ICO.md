@@ -42,7 +42,11 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 7. Cuando se hace click en una consulta (en el historial de consultas) se despliega otra pantalla donde se muestran datos de la consulta y un mapa (integrado con Google Maps). (5 horas)
 8. Registro de medicación: Una lista (que coge la información de la API) con una foto del medicamento, su nombre  y la hora a la que te lo tienes que tomar. (2 horas)
 9. Home: Un label con mensaje “Hola nombrePaciente” y un cardView que recoja las noticias de la página del ICO y las muestre al paciente (5 horas)
-10. El paciente puede hacer click sobre las noticias de la Home y se le abre una pantalla donde puede leerlas (3 horas)
+10. El paciente puede hacer click sobre las noticias de la Home y se le abre una pantalla donde puede leerlas (3 horas).
+11. Hacer guía inicial si es la primera vez que se inicia sesión.
+12. Crear botón de configuración con las opciones Mostrar Guía, Cambiar Contraseña o Idioma.
+13. Hace que funcionen los botones de configuración menos el de Idioma.
+14. Poder elegir idioma entre Catalán y Español.
 
 ![](http://imgfz.com/i/yDqEJ56.jpeg)
 
