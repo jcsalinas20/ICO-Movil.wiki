@@ -43,7 +43,7 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 7. Registro de medicación: Una lista (que coge la información de la API) con una foto del medicamento, su nombre  y la hora a la que te lo tienes que tomar. (2 horas)
 8. Home: Un label con mensaje “Hola nombrePaciente” y un cardView que recoja las noticias de la página del ICO y las muestre al paciente (5 horas)
 9. El paciente puede hacer click sobre las noticias de la Home y se le abre una pantalla donde puede leerlas (3 horas).
-10. Hacer guía inicial si es la primera vez que se inicia sesión. 
+10. Hacer guía inicial si es la primera vez que se inicia sesión. (5 horas)
 11. Crear botón de configuración con las opciones Mostrar Guía, Cambiar Contraseña o Idioma. (1 hora)
 12. Hace que funcionen los botones de configuración menos el de Idioma. (2 horas)
 13. Poder elegir idioma entre Catalán y Español. (5 horas)
@@ -64,6 +64,13 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 9. A la tabla de consultas hay asociado un ContextMenu que permite borrar o modificar las consultas que todavía no se hayan realizado así como programar una nueva consulta.  Cuando se añade o modifica se abre una pestaña con los datos en blanco en caso de agregar o ya rellenados en caso de modificar. En esta pestaña es posible modificar los datos.  Al hacer cualquier cambio se actualiza la base de datos mongo. (3 horas)
 10. También se puede agregar medicación o una consulta a través de un button. (1 hora)
 11. Todos los datos de password e información sensible estarán encriptados. Al agregar un usuario su usuario y password por defecto serán su DNI con letra. (4 horas)
+12. Toolbar en el lateral izquierdo. (1 hora)
+13. Añadir botones en el toolbar para ir al dashboard, a la búsqueda de pacientes, a la interfaz de consultas y para cerrar sesión. (2 horas)
+14. Añadir el nombre del doctor y un texto en el dashboard. (1 hora)
+15. Añadir informes de sexo del paciente y edad al dashboard. (3 horas)
+16. Añadir al dashboard el número de consultas que el médico tiene que atender ese día y el número de pacientes que tiene asignados. (2 horas)
+17. Añadir un calendario al dashboard en que el médico pueda consultar las horas en las que tiene consultas. (3 horas)
+18. Añadir tooltips al toolbar. (1 hora)
 
 ![](http://imgfz.com/i/HQ1NvO8.jpeg)
 
