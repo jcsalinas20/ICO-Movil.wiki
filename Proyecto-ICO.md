@@ -21,43 +21,42 @@ MP09 Programació de serveis i processos.
 Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites, consultes, proves o medicació) durant tot el procés de la malaltia pensant com a pacient i vetllant pel millor tractament possible.
 
 ## API 
-1. Crear API conectada a Mongo Atlas con métodos para autenticar paciente (/paciente/auth), recoger medicación (paciente/medicacion/nombrepaciente) y consultas del paciente (paciente/consultas/nombrepaciente). (5 horas)
-2. Publicar la API en Heroku (1 hora)
+1. Crear API conectada a Mongo Atlas con métodos para autenticar paciente (/paciente/auth), recoger medicación (paciente/medicacion/nombrepaciente) y consultas del paciente (paciente/consultas/nombrepaciente). (5 horas HECHO)
+2. Publicar la API en Heroku (1 hora HECHO)
 
 
 ## BASE DE DATOS
-1. Diagrama base de datos (1 hora).
-2. Crear la base de datos y collections (2 horas).
-3. Introducir datos de ejemplo (1 hora).
+1. Diagrama base de datos (1 hora ECHO).
+2. Crear la base de datos y collections (2 horas HECHO).
+3. Introducir datos de ejemplo (1 hora HECHO).
 
                           DIAGRAMA DB
 ![](http://imgfz.com/i/PQKfHnE.png)
 
 ## MÓVIL
-1. Crear proyecto CORDOVA con MATERIALIZE (1 hora).
-2. Interfaz login (2 horas).
-3. Envía a la API usuario y contraseña, la API devuelve si es correcto o incorrecto. Si es correcto se loggea el usuario. 
-4. Si no es correcto aparece un Toast diciendo “login incorrecto”. Si es el primer acceso la password se tendrá que cambiar obligatoriamente. (4 horas)
-5. Menu footer (que funcione como un tabbed pane) con las pestañas: Home, Historial de consultas, Registro de medicación. (2 horas)
-6. Historial de consultas: Un collapsible en el que aparezca desplegado las consultas pendientes que tiene el paciente y que pueda desplegar una segunda pestaña para ver las consultas que tenía en el pasado. Las consultas se muestran como listas (que cogen la información de la API) y se les puede hacer click. (3 horas)
-7. Cuando se hace click en una consulta (en el historial de consultas) se despliega otra pantalla donde se muestran datos de la consulta y un mapa (integrado con Google Maps). (5 horas)
-8. Registro de medicación: Una lista (que coge la información de la API) con una foto del medicamento, su nombre  y la hora a la que te lo tienes que tomar. (2 horas)
-9. Home: Un label con mensaje “Hola nombrePaciente” y un cardView que recoja las noticias de la página del ICO y las muestre al paciente (5 horas)
-10. El paciente puede hacer click sobre las noticias de la Home y se le abre una pantalla donde puede leerlas (3 horas).
-11. Hacer guía inicial si es la primera vez que se inicia sesión. 
-12. Crear botón de configuración con las opciones Mostrar Guía, Cambiar Contraseña o Idioma. (1 hora)
-13. Hace que funcionen los botones de configuración menos el de Idioma. (2 horas)
-14. Poder elegir idioma entre Catalán y Español. (5 horas)
-15. Crear página de precarga de datos. (1 hora)
-16. Cambiar todos los EndPoint por Variables de Entorno. (2 horas)
+1. Crear proyecto CORDOVA con MATERIALIZE (1 hora HECHO).
+2. Interfaz login (2 horas HECHO).
+3. Envía a la API usuario y contraseña, la API devuelve si es correcto o incorrecto. Si es correcto se loggea el usuario. Si no es correcto aparece un Toast diciendo “login incorrecto”. Si es el primer acceso la password se tendrá que cambiar obligatoriamente. (4 horas HECHO)
+4. Menu footer (que funcione como un tabbed pane) con las pestañas: Home, Historial de consultas, Registro de medicación. (3 horas HECHO)
+5. Historial de consultas: Un collapsible en el que aparezca desplegado las consultas pendientes que tiene el paciente y que pueda desplegar una segunda pestaña para ver las consultas que tenía en el pasado. Las consultas se muestran como listas (que cogen la información de la API) y se les puede hacer click. (3 horas)
+6. Cuando se hace click en una consulta (en el historial de consultas) se despliega otra pantalla donde se muestran datos de la consulta y un mapa (integrado con Google Maps). (5 horas)
+7. Registro de medicación: Una lista (que coge la información de la API) con una foto del medicamento, su nombre  y la hora a la que te lo tienes que tomar. (2 horas)
+8. Home: Un label con mensaje “Hola nombrePaciente” y un cardView que recoja las noticias de la página del ICO y las muestre al paciente (5 horas)
+9. El paciente puede hacer click sobre las noticias de la Home y se le abre una pantalla donde puede leerlas (3 horas).
+10. Hacer guía inicial si es la primera vez que se inicia sesión. 
+11. Crear botón de configuración con las opciones Mostrar Guía, Cambiar Contraseña o Idioma. (1 hora)
+12. Hace que funcionen los botones de configuración menos el de Idioma. (2 horas)
+13. Poder elegir idioma entre Catalán y Español. (5 horas)
+14. Crear página de pre carga de datos. (2 hora)
+15. Cambiar todos los EndPoint por Variables de Entorno. (2 horas)
 
 ![](http://imgfz.com/i/yDqEJ56.jpeg)
 
 ## DESKTOP
-1. Interfaz login (1 hora)
-2. El login se conecta con la base de datos y autentica al doctor (1 hora).
-3. Cuando el médico se loggea el programa carga los datos de pacientes de ese doctor consultando a la base de datos. (1 hora)
-4. Crear MenuBar con opciones para manejar pacientes (añadir paciente, ver paciente) y logout (1 hora)
+1. Interfaz login (1 hora HECHO)
+2. El login se conecta con la base de datos y autentica al doctor (1 hora HECHO).
+3. Cuando el médico se loggea el programa carga los datos de pacientes de ese doctor consultando a la base de datos. (1 hora HECHO)
+4. Crear MenuBar con opciones para manejar pacientes (añadir paciente, ver paciente) y logout (1 hora HECHO)
 5. En Home: List de pacientes asignados a ese doctor con un buscador para buscar un paciente concreto. (2 horas)
 6. En Home: Cuando haces click en un paciente te aparece su ficha a la derecha de la pantalla con un botón para editarlo. (1 hora)
 7. En la pantalla de paciente se incluyen dos Table, una de medicación y la otra de consultas. Ambas recogen la información de la base de datos mongodb de cada paciente. (2 horas)
