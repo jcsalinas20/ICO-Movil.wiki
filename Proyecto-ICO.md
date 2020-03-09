@@ -57,7 +57,7 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 2. El login se conecta con la base de datos y autentica al doctor (1 hora HECHO).
 3. Cuando el médico se loggea el programa carga los datos de pacientes de ese doctor consultando a la base de datos. (1 hora HECHO)
 4. Crear MenuBar con opciones para manejar pacientes (añadir paciente, ver paciente) y logout (1 hora HECHO)
-5. En Home: List de pacientes asignados a ese doctor con un buscador para buscar un paciente concreto. (2 horas)
+5. En Búsqueda: List de pacientes asignados a ese doctor con un buscador para buscar un paciente concreto. (2 horas)
 6. En Home: Cuando haces click en un paciente te aparece su ficha a la derecha de la pantalla con un botón para editarlo. (1 hora)
 7. En la pantalla de paciente se incluyen dos Table, una de medicación y la otra de consultas. Ambas recogen la información de la base de datos mongodb de cada paciente. (2 horas)
 8. A la tabla de medicación hay asociado un ContextMenu que permite borrar un medicamento, modificarlo o agregar uno nuevo. Cuando se añade o modifica se abre una pestaña con los datos en blanco en caso de agregar o ya rellenados en caso de modificar. En esta pestaña es posible modificar los datos.  Al hacer cualquier cambio se actualiza la base de datos mongo. (3 horas)
