@@ -73,5 +73,14 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 ![](http://imgfz.com/i/HQ1NvO8.jpeg)
 
 ## Reloj
-1. Aplicación para smartwatch que se empareje con el teléfono y reciba alertas a la hora de tomar la medicación. (15 horas).
-3. Asistente de voz en el smartwatch que permita interactuar para consultar información sobre la medicación y sobre las consultas. (25 horas).
+1. Búsqueda de un smartwatch compatible con lo que queremos hacer. (1 hora)
+2. Crear un proyecto que se compile para un smartwatch con Android Wear 2.0. Incluyendo la investigación necesaria. (3 horas)
+3. Que la aplicación del smartwatch se empareje con el teléfono (4 horas).
+4. Diseñar las interfaces para recibir notificaciones de consultas y medicación. (2 horas). 
+5. Que la aplicación reciba notificaciones del teléfono sobre consultas y medicación. (5 horas)
+6. Hacer que la aplicación se mantenga encendida en segundo plano (5 horas).
+7. Hacer que la aplicación recoja la medicación del usuario y sus consultas. (2 horas)
+8. La aplicación detecta comandos de voz (6 horas).
+9. Interfaz que muestre al paciente su medicación y otra para sus consultas. (3 horas)
+10. La aplicación identifica el mensaje de voz y muestra esos datos al usuario (6 horas).
+11. La aplicación es capaz de emitir sonido para responder la pregunta del usuario (3 horas).
