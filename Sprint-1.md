@@ -18,5 +18,5 @@
 11. Interfaz login (1 hora)
 12. El login se conecta con la base de datos y autentica al doctor (1 hora).
 13. Cuando el médico se loggea el programa carga los datos de pacientes de ese doctor consultando a la base de datos. (1 hora)
-14. Crear MenuBar con opciones para manejar pacientes (añadir paciente, ver paciente) y logout (1 hora)
+14. Toolbar en el lateral izquierdo. (1 hora)
 
