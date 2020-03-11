@@ -1,7 +1,7 @@
 # BASE DE DATOS
 - Reconfigurar las Collection de la base de datos: añadir la tabla consultas, asociar la medicación a los pacientes y crear una tabla intermedia que relacione los pacientes con sus respectivos doctores. (2 horas)
 
-#API
+# API
 - Creación de TOKEN y validación de usuario con este (3 horas)
 
 # MÓVIL
