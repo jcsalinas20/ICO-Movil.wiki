@@ -55,7 +55,7 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 1. Interfaz login (1 hora HECHO)
 2. El login se conecta con la base de datos y autentica al doctor (1 hora HECHO).
 3. Cuando el médico se loggea el programa carga los datos de pacientes de ese doctor consultando a la base de datos. (1 hora HECHO)
-4. Crear MenuBar con opciones para manejar pacientes (añadir paciente, ver paciente) y logout (1 hora HECHO)
+4. Toolbar en el lateral izquierdo. (1 hora)
 5. En Búsqueda: List de pacientes asignados a ese doctor con un buscador para buscar un paciente concreto. (2 horas)
 6. En Home: Cuando haces click en un paciente te aparece su ficha a la derecha de la pantalla con un botón para editarlo. (1 hora)
 7. En la pantalla de paciente se incluyen dos Table, una de medicación y la otra de consultas. Ambas recogen la información de la base de datos mongodb de cada paciente. (2 horas)
@@ -63,13 +63,12 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 9. A la tabla de consultas hay asociado un ContextMenu que permite borrar o modificar las consultas que todavía no se hayan realizado así como programar una nueva consulta.  Cuando se añade o modifica se abre una pestaña con los datos en blanco en caso de agregar o ya rellenados en caso de modificar. En esta pestaña es posible modificar los datos.  Al hacer cualquier cambio se actualiza la base de datos mongo. (3 horas)
 10. También se puede agregar medicación o una consulta a través de un button. (1 hora)
 11. Todos los datos de password e información sensible estarán encriptados. Al agregar un usuario su usuario y password por defecto serán su DNI con letra. (4 horas)
-12. Toolbar en el lateral izquierdo. (1 hora)
-13. Añadir botones en el toolbar para ir al dashboard, a la búsqueda de pacientes, a la interfaz de consultas y para cerrar sesión. (2 horas)
-14. Añadir el nombre del doctor y un texto en el dashboard. (1 hora)
-15. Añadir informes de sexo del paciente y edad al dashboard. (3 horas)
-16. Añadir al dashboard el número de consultas que el médico tiene que atender ese día y el número de pacientes que tiene asignados. (2 horas)
-17. Añadir un calendario al dashboard en que el médico pueda consultar las horas en las que tiene consultas. (3 horas)
-18. Añadir tooltips al toolbar. (1 hora)
+12. Añadir botones en el toolbar para ir al dashboard, a la búsqueda de pacientes, a la interfaz de consultas y para cerrar sesión. (2 horas)
+13. Añadir el nombre del doctor y un texto en el dashboard. (1 hora)
+14. Añadir informes de sexo del paciente y edad al dashboard. (3 horas)
+15. Añadir al dashboard el número de consultas que el médico tiene que atender ese día y el número de pacientes que tiene asignados. (2 horas)
+16. Añadir un calendario al dashboard en que el médico pueda consultar las horas en las que tiene consultas. (3 horas)
+17. Añadir tooltips al toolbar. (1 hora)
 
 ![](http://imgfz.com/i/HQ1NvO8.jpeg)
 
