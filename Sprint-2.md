@@ -5,7 +5,9 @@
 - Creación de TOKEN y validación de usuario con este (3 horas)
 
 # MÓVIL
-
+- Crear página de precarga de datos. (2 hora)
+- Crear botón de configuración con las opciones Mostrar Guía, Cambiar Contraseña o Idioma. (1 hora)
+- Hacer guía inicial si es la primera vez que se inicia sesión. (5 horas)
 
 # DESKTOP
 - Reconfigurar Desktop para que coja los datos de Mongo en la nueva estructura (2 horas).
