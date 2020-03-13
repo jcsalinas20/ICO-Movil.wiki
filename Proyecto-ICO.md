@@ -48,6 +48,7 @@ Com millorar la comunicació hospital – pacient (diagnòstic, gestió de cites
 12. Hace que funcionen los botones de configuración menos el de Idioma. (2 horas)
 13. Poder elegir idioma entre Catalán y Español. (5 horas)
 14. Crear página de pre carga de datos. (2 hora)
+15. Crear checkbox que sea para iniciar sesión automáticamente con el token (2 horas)
 
 ![](http://imgfz.com/i/yDqEJ56.jpeg)
 
