@@ -8,3 +8,8 @@
 * Mostrar las noticias de la página web de la ICO en el movil. (2 horas)
 
 # Desktop (Marc)
+* Cuando se modifican datos en los TableView de consultas o medicamentos se actualizan/añaden/borran automáticamente en la base de datos (5 horas).
+* En el dashboard aparece el nombre del doctor con el número de consultas que tiene pendientes (1 hora)
+* En el dashboard se calculan los pacientes y consultas asignadas al doctor, así como los medicamentos que ha recetado (2 horas).
+* En el dashboard aparecen dos gráficos: uno por la edad de los pacientes y otro por su género. (3 horas).
+* El dashboard se diseñará con una interfaz limpia aplicando estilos css (1 hora).
