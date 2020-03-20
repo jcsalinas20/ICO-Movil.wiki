@@ -1,8 +1,11 @@
 # API (Juan Carlos)
-
+* Crear end point para cerrar sesión. (1 hora)
 
 # Movil (Juan Carlos)
-
+* Botón de actualizar las noticias. (1 hora)
+* Hacer que funcionen los botones de cerrar sesión y cambiar contraseña de Perfil. (2 horas)
+* Crear la Guía inicial si es la primera vez que se inicia la sesión. (7 horas)
+* Hacer que en el menú funcione el botón de Guía. (1 hora)
 
 # Desktop (Marc)
 * ListView en el DashBoard donde aparecen las consultas que le quedan pendientes al doctor, ordenadas por hora. (2 horas)
