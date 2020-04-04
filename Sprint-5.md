@@ -1,4 +1,5 @@
 ## #SiQueRoleamos
+Nos asignamos Juan Carlos (API y Movil) y Marc (Desktop y Mongo) como de costumbre pero estábamos esperando a que nos digieras si teníamos que cambiar de roles, aún no habíamos empezado nada :(
 
 # API (Marc)
 * End point para cambiar de Idioma. (1 hora)
