@@ -1,13 +1,15 @@
-# API (Juan Carlos)
+## #SiQueRoleamos
+
+# API (Marc)
 * End point para cambiar de Idioma. (1 hora)
 
-# Movil (Juan Carlos)
+# Movil (Marc)
 * Iniciar sesión automáticamente si tiene token. (2 hora)
 * Cerrar la sesión si ya ha expirado el token. (2 hora)
 * Poder cambiar de idioma de castellano a catalán (Aquí pongo tantas horas porque hay que traducir todo el texto de la APP). (6 horas)
 * Botón de cambiar idioma en la pantalla de perfil. (1 hora)
 
-# Desktop y MONGO (Marc)
+# Desktop y MONGO (Juan Carlos)
 * Añadir a la colección doctores sus horarios y días de trabajo (1 hora).
 * Sólo permitir iniciar sesión a los doctores en su horario laboral (2 horas).
 * Se implementará un menú bar en el Dashboard con dos opciones: cambiar el idioma de catalán a castellano y cerrar sesión. (2 horas).
