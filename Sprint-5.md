@@ -14,8 +14,7 @@ Nos asignamos Juan Carlos (API y Movil) y Marc (Desktop y Mongo) como de costumb
 * Añadir a la colección doctores sus horarios y días de trabajo (1 hora).
 * Sólo permitir iniciar sesión a los doctores en su horario laboral (2 horas).
 * Se implementará un menú button en el Dashboard con dos opciones: cambiar el idioma de catalán a castellano y cerrar sesión. (2 horas).
-* Se traducirá la aplicación del castellano al catalán (2 horas).
+* Se traducirá la aplicación del castellano al catalán utilizando Resource Bundle (4 horas).
 * El programa se cerrará si el doctor pulsa en la opción del menú (1 hora).
 * Se aplicarán estilos CSS al Menu (2 horas).
-* Se añadirá un icono a la aplicación (2 horas).
 
