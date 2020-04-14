@@ -8,7 +8,7 @@ Nos asignamos Juan Carlos (API y Movil) y Marc (Desktop y Mongo) como de costumb
 * Iniciar sesión automáticamente si tiene token. (2 hora)
 * Cerrar la sesión si ya ha expirado el token. (2 hora)
 * Poder cambiar de idioma de castellano a catalán (Aquí pongo tantas horas porque hay que traducir todo el texto de la APP). (3 horas)
-* Botón de cambiar idioma en la pantalla de perfil que abre un Dialog para escoger el idioma entre castellano y catalán. Al hacer click en un idioma llama a la API y cambia el idioma de la aplicación. (3 hora)
+* Botón de cambiar idioma en la pantalla de perfil que abre un Dialog para escoger el idioma entre castellano y catalán. Al hacer click en un idioma llama a la API y cambia el idioma de la aplicación. (3 horas)
 
 # Desktop y MONGO (Juan Carlos)
 * Añadir a la colección doctores sus horarios y días de trabajo (1 hora).
